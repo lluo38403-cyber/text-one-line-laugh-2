@@ -18,6 +18,7 @@ def validate(text):
     assert text == text.strip(), "entry must not have leading or trailing whitespace"
     assert len(text) <= MAX_CHARS, f"entry is {len(text)} chars, limit is {MAX_CHARS}"
     assert "\n" not in text, "entry must be a single line"
+    assert "  " not in text, "entry must not contain double spaces"
 
 
 def main():
